@@ -1,6 +1,6 @@
 # Brett Adams
 
-I build backend services and data pipelines. I’m a Computer Science student in the Software Engineering program at the University of Windsor, graduating in 2027, and a Data Analyst Intern, Global Data Operations, at Geotab. I’m based in Vineland, Ontario.
+I build backend services and data pipelines. I’m a Computer Science student in the Software Engineering program at the University of Windsor, graduating in 2027, and a Data Analyst Intern at Geotab.
 
 ## Projects
 
